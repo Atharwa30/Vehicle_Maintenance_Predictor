@@ -26,6 +26,6 @@ Keep the CSV beside `app.py` with its original filename. The app trains from the
 
 ## Contributors
 
-- [Atharwa Chandrashekhar Sadawarte](https://github.com/Atharwa30)
-- [Vikas Prabhakaran](https://github.com/V-181)
-- [Divyanshu Purbia](https://github.com/divyanshupurbia478-sudo)
+- [Atharwa Chandrashekhar Sadawarte](https://github.com/Atharwa30) ([@Atharwa30](https://github.com/Atharwa30))
+- [Vikas Prabhakaran](https://github.com/V-181) ([@V-181](https://github.com/V-181))
+- [Divyanshu Purbia](https://github.com/divyanshupurbia478-sudo) ([@divyanshupurbia478-sudo](https://github.com/divyanshupurbia478-sudo))
