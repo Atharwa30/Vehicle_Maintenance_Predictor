@@ -28,4 +28,4 @@ Keep the CSV beside `app.py` with its original filename. The app trains from the
 
 - [Atharwa Chandrashekhar Sadawarte](https://github.com/Atharwa30)
 - [Vikas Prabhakaran](https://github.com/V-181)
-- divyanshupurbia478
+- [Divyanshu Purbia](https://github.com/divyanshupurbia478-sudo)
