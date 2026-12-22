@@ -26,10 +26,6 @@ Keep the CSV beside `app.py` with its original filename. The app trains from the
 
 ## Contributors
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://github.com/Atharwa30"><img src="https://github.com/Atharwa30.png?size=160" width="80" height="80" alt="Atharwa Chandrashekhar Sadawarte"><br><strong>Atharwa Chandrashekhar Sadawarte</strong><br>@Atharwa30</a></td>
-    <td align="center" width="33%"><a href="https://github.com/V-181"><img src="https://github.com/V-181.png?size=160" width="80" height="80" alt="Vikas Prabhakaran"><br><strong>Vikas Prabhakaran</strong><br>@V-181</a></td>
-    <td align="center" width="33%"><a href="https://github.com/divyanshupurbia478-sudo"><img src="https://github.com/divyanshupurbia478-sudo.png?size=160" width="80" height="80" alt="Divyanshu Purbia"><br><strong>Divyanshu Purbia</strong><br>@divyanshupurbia478-sudo</a></td>
-  </tr>
-</table>
+- [Atharwa Chandrashekhar Sadawarte](https://github.com/Atharwa30) ([@Atharwa30](https://github.com/Atharwa30))
+- [Vikas Prabhakaran](https://github.com/V-181) ([@V-181](https://github.com/V-181))
+- [Divyanshu Purbia](https://github.com/divyanshupurbia478-sudo) ([@divyanshupurbia478-sudo](https://github.com/divyanshupurbia478-sudo))
